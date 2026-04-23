@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | @mtslsa09</title>
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --secondary: #7000ff;
+            --bg: #0a0a0c;
+            --card-bg: #16161a;
+            --text: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Efeito de luz de fundo */
+        .glow {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--primary);
+            filter: blur(150px);
+            opacity: 0.15;
+            z-index: -1;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 24px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            max-width: 450px;
+            width: 90%;
+            backdrop-filter: blur(10px);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            padding: 4px;
+        }
+
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: var(--bg);
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+        p {
+            color: #a0a0a5;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Cores específicas dos botões */
+        .github {
+            background: #24292e;
+        }
+
+        .whatsapp {
+            background: #25d366;
+            color: #fff;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            filter: brightness(1.2);
+        }
+
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        /* Pequena animação de entrada */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            animation: fadeIn 0.8s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glow"></div>
+
+    <div class="container">
+        <div class="profile-img">
+            <img src="https://github.com/mtslsa09.png" alt="Foto de Perfil">
+        </div>
+
+        <h1>Mtslsa09</h1>
+        <p>Desenvolvedor apaixonado por tecnologia, games e soluções criativas. Conecte-se comigo abaixo!</p>
+
+        <div class="links-container">
+            <a href="https://github.com/mtslsa09" target="_blank" class="link-card github">
+                <svg style="width:20px; margin-right:10px" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+            </a>
+
+            <a href="https://wa.me/5564933002560" target="_blank" class="link-card whatsapp">
+                <svg style="width:20px; margin-right:10px" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.417-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.652zm6.599-3.835c1.404.831 2.975 1.269 4.587 1.27h.005c5.312 0 9.635-4.322 9.637-9.634.001-2.573-1.003-4.991-2.826-6.815-1.824-1.824-4.244-2.827-6.817-2.828-5.312 0-9.635 4.322-9.637 9.634-.001 1.704.444 3.364 1.287 4.825l-.993 3.628 3.744-.98zm11.367-7.202c-.314-.157-1.859-.918-2.148-1.023-.289-.105-.499-.157-.709.157-.21.314-.813 1.023-.996 1.231-.184.21-.367.236-.681.079-.314-.157-1.327-.489-2.528-1.559-.933-.833-1.564-1.862-1.748-2.177-.184-.315-.02-.485.137-.641.142-.14.314-.367.472-.551.157-.184.21-.314.314-.524.105-.21.052-.394-.026-.551-.079-.157-.709-1.706-.971-2.336-.255-.613-.514-.53-.709-.54l-.603-.01c-.21 0-.551.079-.839.394-.289.314-1.101 1.076-1.101 2.624 0 1.548 1.127 3.045 1.285 3.255.158.21 2.219 3.389 5.375 4.752.751.325 1.337.518 1.793.663.754.24 1.441.206 1.983.125.604-.09 1.859-.761 2.121-1.469.262-.708.262-1.312.184-1.443-.079-.131-.289-.21-.603-.367z"/></svg>
+                WhatsApp
+            </a>
+        </div>
+
+        <div class="footer">
+            Criado com <span style="color: #ff0055;">&hearts;</span> por Mtslsa09
+        </div>
+    </div>
+
+</body>
+</html>
